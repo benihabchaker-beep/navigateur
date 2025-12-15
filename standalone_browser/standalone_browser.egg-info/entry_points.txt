@@ -1,0 +1,2 @@
+[console_scripts]
+standalone-browser = standalone_browser.__main__:main

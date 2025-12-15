@@ -1,0 +1,65 @@
+pre { background-color: lightgray; }
+
+/* Hide non-visual elements */
+head, style, script, link, meta, title { display: none; }
+
+/* Button styling - Chrome-like default */
+button {
+    font-size: 16px;
+    font-weight: normal;
+    font-style: normal;
+    background-color: #f0f0f0;
+    color: #000000;
+    border-radius: 3px;
+    padding: 8px;
+    margin: 4px;
+}
+
+button:focus {
+    outline: 2px solid #4d90fe;
+}
+
+/* Input styling - Chrome-like white background with border */
+input {
+    font-size: 16px;
+    font-weight: normal;
+    font-style: normal;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 6px;
+    margin: 4px;
+}
+
+input:focus {
+    outline: 2px solid #4d90fe;
+}
+
+a { color: #0000ee; }
+a:visited { color: #551a8b; }
+i { font-style: italic; }
+b { font-weight: bold; }
+small { font-size: 90%; }
+big { font-size: 110%; }
+
+div:focus { outline: 1px solid black; }
+
+a:focus { outline: 1px solid black; }
+
+iframe { outline: 1px solid black; }
+
+@media (prefers-color-scheme: dark) {
+
+a { color: #8ab4f8; }
+a:visited { color: #c58af9; }
+input { background-color: #3c4043; color: #e8eaed; }
+button { background-color: #5f6368; color: #e8eaed; }
+
+input:focus { outline: 2px solid #8ab4f8; }
+
+button:focus { outline: 2px solid #8ab4f8; }
+
+div:focus { outline: 1px solid white; }
+
+a:focus { outline: 1px solid white; }
+
+}
